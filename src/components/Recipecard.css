@@ -1,0 +1,40 @@
+.card {
+  background: white;
+  border-radius: 12px;
+  padding: 20px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+}
+
+.card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.card h2 {
+  margin: 15px 0;
+}
+
+.card p {
+  margin: 10px 0;
+  line-height: 1.6;
+}
+
+.card h3 {
+  margin-top: 15px;
+  color: #ff6b35;
+}
+
+.card ul {
+  margin-left: 20px;
+}
+
+.card li {
+  margin-bottom: 6px;
+}
+
+.card p:last-child {
+  max-height: 180px;
+  overflow-y: auto;
+}
